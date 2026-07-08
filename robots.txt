@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://zegelink.github.io/sitemap.xml
